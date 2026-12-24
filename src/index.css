@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy: #4A0D1F;
+  --color-maroon: #300713;
+  --color-obsidian: #100C0D;
+  --color-gold: #C6A15B;
+  --color-champagne: #E6D5B5;
+  --color-ivory: #F4EEE5;
+
+  --font-display: "Cinzel", "Cormorant Garamond", Georgia, serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+  --font-arabic: "Amiri", "Traditional Arabic", serif;
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #100C0D;
+    color: #F4EEE5;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    overflow-x: clip;
+    background-color: #100C0D;
+    font-family: var(--font-serif);
+    color: #F4EEE5;
+  }
+
+  img,
+  svg {
+    max-width: 100%;
+  }
+
+  /* Subtle luxury custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #100C0D;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #4A0D1F;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C6A15B;
+  }
+}
+
+/* Rich outer ambient canvas behind the mobile-proportioned card */
+.outer-canvas {
+  background-color: #100C0D;
+  background-image:
+    radial-gradient(ellipse at 12% 10%, rgba(74, 13, 31, 0.34) 0%, transparent 48%),
+    radial-gradient(ellipse at 88% 92%, rgba(74, 13, 31, 0.38) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 45%, rgba(48, 7, 19, 0.25) 0%, transparent 65%);
+}
+
+/* Main invitation vertical card surface */
+.invitation-card-shell {
+  background-color: #14090D;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(74, 13, 31, 0.42) 0%, transparent 55%),
+    radial-gradient(circle at 50% 100%, rgba(48, 7, 19, 0.5) 0%, transparent 55%);
+  box-shadow:
+    0 0 0 1px rgba(198, 161, 91, 0.16),
+    0 25px 70px rgba(0, 0, 0, 0.78),
+    0 0 90px rgba(74, 13, 31, 0.22);
+}
+
+/* Subtle Islamic/Mughal geometric lattice overlay */
+.mughal-pattern-subtle {
+  background-image: radial-gradient(rgba(198, 161, 91, 0.08) 1px, transparent 1px),
+    radial-gradient(rgba(198, 161, 91, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Alternating section surfaces matching the reference vertical cadence */
+.band-dark {
+  background: linear-gradient(180deg, #12090C 0%, #17080D 100%);
+}
+
+.band-maroon {
+  background: linear-gradient(180deg, #270711 0%, #300713 50%, #24060F 100%);
+}
+
+.band-burgundy {
+  background: linear-gradient(180deg, #340816 0%, #4A0D1F 52%, #2B0612 100%);
+}
+
+.band-closing {
+  background: linear-gradient(180deg, #2A0712 0%, #1A070C 52%, #100C0D 100%);
+}
+
+/* Antique gold hairline text & metallic feel */
+.text-gold-foil {
+  background: linear-gradient(135deg, #E6D5B5 0%, #C6A15B 42%, #F4EEE5 58%, #B88E46 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Gold diagonal door slats mimicking the reference arched double doors */
+.door-panel-left {
+  background-color: #19090E;
+  background-image:
+    repeating-linear-gradient(
+      135deg,
+      rgba(198, 161, 91, 0.09) 0px,
+      rgba(198, 161, 91, 0.09) 1px,
+      transparent 1px,
+      transparent 14px
+    ),
+    linear-gradient(180deg, #2A0A14 0%, #15070B 100%);
+}
+
+.door-panel-right {
+  background-color: #19090E;
+  background-image:
+    repeating-linear-gradient(
+      -135deg,
+      rgba(198, 161, 91, 0.09) 0px,
+      rgba(198, 161, 91, 0.09) 1px,
+      transparent 1px,
+      transparent 14px
+    ),
+    linear-gradient(180deg, #2A0A14 0%, #15070B 100%);
+}
+
+/* Arch frame utility */
+.arch-top {
+  border-top-left-radius: 9999px;
+  border-top-right-radius: 9999px;
+}
+
+/* Delicate equalizer bar animation for MusicController */
+@keyframes eqPulse {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.eq-bar {
+  transform-origin: bottom;
+  animation: eqPulse 0.9s ease-in-out infinite;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateY(-14px) rotate(10deg);
+    opacity: 0.85;
+  }
+}
+
+.petal-float {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .eq-bar,
+  .petal-float {
+    animation: none !important;
+  }
+}
