@@ -2,9 +2,8 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 /**
- * Corner Floral Spray — Luxury antique gold, dusty rose, ivory & deep maroon
- * botanical branches mirroring the reference site's top-left and bottom-right
- * floral accents.
+ * Corner Floral Spray — Soft blush pink, warm ivory, champagne cream, pale
+ * peach, dusty rose & muted sage botanical branches with antique-gold outlines.
  */
 export function FloralCorner({ className = '', position = 'top-left' }) {
   const rotation =
@@ -29,7 +28,7 @@ export function FloralCorner({ className = '', position = 'top-left' }) {
         d="M8 14C46 28 84 62 128 84C170 105 210 108 258 92"
         stroke="#C6A15B"
         strokeWidth="1.2"
-        strokeOpacity="0.65"
+        strokeOpacity="0.78"
         strokeLinecap="round"
       />
       {/* Secondary trailing branch */}
@@ -37,18 +36,18 @@ export function FloralCorner({ className = '', position = 'top-left' }) {
         d="M12 22C24 72 34 114 48 158C56 184 68 208 88 232"
         stroke="#C6A15B"
         strokeWidth="1.05"
-        strokeOpacity="0.52"
+        strokeOpacity="0.65"
         strokeLinecap="round"
       />
       <path
         d="M68 54C106 38 142 26 184 22"
         stroke="#C6A15B"
         strokeWidth="0.9"
-        strokeOpacity="0.45"
+        strokeOpacity="0.58"
         strokeLinecap="round"
       />
 
-      {/* Leaves */}
+      {/* Leaves — subtle muted sage */}
       {[
         'M60 44C72 30 88 32 92 42C80 50 66 50 60 44Z',
         'M118 76C132 62 146 64 150 76C136 84 124 84 118 76Z',
@@ -63,17 +62,17 @@ export function FloralCorner({ className = '', position = 'top-left' }) {
         <path
           key={i}
           d={d}
-          fill="#4A0D1F"
+          fill="#8E9E8E"
           fillOpacity="0.48"
           stroke="#C6A15B"
           strokeWidth="0.9"
-          strokeOpacity="0.58"
+          strokeOpacity="0.7"
         />
       ))}
 
-      {/* Large primary blossom */}
+      {/* Large primary blossom — soft blush pink with dusty rose depth */}
       <g transform="translate(70, 88)">
-        {[0, 72, 144, 216, 288].map((deg) => (
+        {[0, 72, 144, 216, 288].map((deg, idx) => (
           <ellipse
             key={deg}
             cx="0"
@@ -81,20 +80,20 @@ export function FloralCorner({ className = '', position = 'top-left' }) {
             rx="14"
             ry="20"
             transform={`rotate(${deg})`}
-            fill="#6E1B32"
-            fillOpacity="0.55"
+            fill={idx % 2 === 0 ? '#F2CDD2' : '#E5B4BC'}
+            fillOpacity="0.86"
             stroke="#C6A15B"
             strokeWidth="1"
-            strokeOpacity="0.72"
+            strokeOpacity="0.85"
           />
         ))}
-        <circle cx="0" cy="0" r="8" fill="#C6A15B" fillOpacity="0.75" />
-        <circle cx="0" cy="0" r="4" fill="#E6D5B5" fillOpacity="0.9" />
+        <circle cx="0" cy="0" r="8" fill="#C6A15B" fillOpacity="0.9" />
+        <circle cx="0" cy="0" r="4" fill="#F4EEE5" fillOpacity="0.96" />
       </g>
 
-      {/* Secondary ivory-gold blossom */}
+      {/* Secondary warm ivory & champagne cream blossom */}
       <g transform="translate(148, 56)">
-        {[0, 72, 144, 216, 288].map((deg) => (
+        {[0, 72, 144, 216, 288].map((deg, idx) => (
           <ellipse
             key={deg}
             cx="0"
@@ -102,19 +101,19 @@ export function FloralCorner({ className = '', position = 'top-left' }) {
             rx="8.5"
             ry="12.5"
             transform={`rotate(${deg})`}
-            fill="#E6D5B5"
-            fillOpacity="0.24"
+            fill={idx % 2 === 0 ? '#F4EEE5' : '#EFE2CA'}
+            fillOpacity="0.84"
             stroke="#C6A15B"
             strokeWidth="0.85"
-            strokeOpacity="0.65"
+            strokeOpacity="0.8"
           />
         ))}
-        <circle cx="0" cy="0" r="4.5" fill="#C6A15B" fillOpacity="0.8" />
+        <circle cx="0" cy="0" r="4.5" fill="#C6A15B" fillOpacity="0.92" />
       </g>
 
-      {/* Small bud blossom */}
+      {/* Small bud blossom — pale peach & dusty rose */}
       <g transform="translate(36, 152)">
-        {[0, 72, 144, 216, 288].map((deg) => (
+        {[0, 72, 144, 216, 288].map((deg, idx) => (
           <ellipse
             key={deg}
             cx="0"
@@ -122,29 +121,29 @@ export function FloralCorner({ className = '', position = 'top-left' }) {
             rx="6"
             ry="9"
             transform={`rotate(${deg})`}
-            fill="#8D2B44"
-            fillOpacity="0.5"
+            fill={idx % 2 === 0 ? '#F3D5C1' : '#DFA5B0'}
+            fillOpacity="0.86"
             stroke="#C6A15B"
             strokeWidth="0.8"
-            strokeOpacity="0.65"
+            strokeOpacity="0.82"
           />
         ))}
-        <circle cx="0" cy="0" r="3" fill="#E6D5B5" fillOpacity="0.85" />
+        <circle cx="0" cy="0" r="3" fill="#F4EEE5" fillOpacity="0.95" />
       </g>
 
       {/* Tiny accent buds */}
-      <circle cx="192" cy="84" r="5" fill="#C6A15B" fillOpacity="0.45" />
-      <circle cx="226" cy="92" r="3.2" fill="#E6D5B5" fillOpacity="0.6" />
-      <circle cx="72" cy="216" r="4" fill="#C6A15B" fillOpacity="0.5" />
-      <circle cx="90" cy="126" r="2.2" fill="#E6D5B5" fillOpacity="0.55" />
-      <circle cx="116" cy="54" r="2" fill="#C6A15B" fillOpacity="0.6" />
+      <circle cx="192" cy="84" r="5" fill="#DFA5B0" fillOpacity="0.78" stroke="#C6A15B" strokeWidth="0.7" strokeOpacity="0.75" />
+      <circle cx="226" cy="92" r="3.2" fill="#F4EEE5" fillOpacity="0.85" />
+      <circle cx="72" cy="216" r="4" fill="#F3D5C1" fillOpacity="0.8" stroke="#C6A15B" strokeWidth="0.6" strokeOpacity="0.7" />
+      <circle cx="90" cy="126" r="2.2" fill="#EFE2CA" fillOpacity="0.82" />
+      <circle cx="116" cy="54" r="2" fill="#F2CDD2" fillOpacity="0.82" />
     </svg>
   );
 }
 
 /**
- * Horizontal Floral Garland — mirrors the reference divider above Bismillah,
- * inside event arch headers, RSVP, Looking Forward, and Closing sections.
+ * Horizontal Floral Garland — Soft blush pink, warm ivory, champagne cream,
+ * pale peach & subtle muted sage with antique-gold outlines.
  */
 export function FloralGarland({ className = '' }) {
   return (
@@ -160,16 +159,16 @@ export function FloralGarland({ className = '' }) {
         d="M18 30C62 20 112 24 160 27C208 24 258 20 302 30"
         stroke="#C6A15B"
         strokeWidth="0.95"
-        strokeOpacity="0.65"
+        strokeOpacity="0.78"
         strokeLinecap="round"
       />
       <path
         d="M52 24C84 36 122 36 160 27C198 36 236 36 268 24"
         stroke="#C6A15B"
         strokeWidth="0.65"
-        strokeOpacity="0.4"
+        strokeOpacity="0.52"
       />
-      {/* Left & Right Leaves */}
+      {/* Left & Right Leaves — subtle muted sage */}
       {[
         'M68 25C76 16 88 16 94 23C84 28 74 28 68 25Z',
         'M104 26C114 15 126 16 130 25C120 30 110 30 104 26Z',
@@ -181,18 +180,18 @@ export function FloralGarland({ className = '' }) {
         <path
           key={i}
           d={d}
-          fill="#4A0D1F"
-          fillOpacity="0.58"
+          fill="#8E9E8E"
+          fillOpacity="0.52"
           stroke="#C6A15B"
           strokeWidth="0.75"
-          strokeOpacity="0.62"
+          strokeOpacity="0.72"
         />
       ))}
 
-      {/* Side petite blossoms */}
+      {/* Side petite blossoms — warm ivory & champagne cream */}
       {[96, 224].map((cx) => (
         <g key={cx} transform={`translate(${cx}, 25)`}>
-          {[0, 72, 144, 216, 288].map((deg) => (
+          {[0, 72, 144, 216, 288].map((deg, idx) => (
             <ellipse
               key={deg}
               cx="0"
@@ -200,20 +199,20 @@ export function FloralGarland({ className = '' }) {
               rx="4.2"
               ry="6"
               transform={`rotate(${deg})`}
-              fill="#E6D5B5"
-              fillOpacity="0.22"
+              fill={idx % 2 === 0 ? '#F4EEE5' : '#F3D5C1'}
+              fillOpacity="0.86"
               stroke="#C6A15B"
               strokeWidth="0.7"
-              strokeOpacity="0.68"
+              strokeOpacity="0.82"
             />
           ))}
-          <circle cx="0" cy="0" r="2.2" fill="#C6A15B" fillOpacity="0.85" />
+          <circle cx="0" cy="0" r="2.2" fill="#C6A15B" fillOpacity="0.92" />
         </g>
       ))}
 
-      {/* Center hero rose */}
+      {/* Center hero rose — soft blush pink & dusty rose */}
       <g transform="translate(160, 27)">
-        {[0, 60, 120, 180, 240, 300].map((deg) => (
+        {[0, 60, 120, 180, 240, 300].map((deg, idx) => (
           <ellipse
             key={deg}
             cx="0"
@@ -221,26 +220,26 @@ export function FloralGarland({ className = '' }) {
             rx="6.2"
             ry="8.8"
             transform={`rotate(${deg})`}
-            fill="#6E1B32"
-            fillOpacity="0.7"
+            fill={idx % 2 === 0 ? '#F2CDD2' : '#DFA5B0'}
+            fillOpacity="0.9"
             stroke="#C6A15B"
             strokeWidth="0.85"
-            strokeOpacity="0.82"
+            strokeOpacity="0.88"
           />
         ))}
         <circle cx="0" cy="0" r="4" fill="#C6A15B" />
         <circle cx="0" cy="0" r="1.8" fill="#F4EEE5" />
       </g>
 
-      {/* Gold dots */}
+      {/* Ivory & champagne accent dots */}
       {[34, 46, 134, 186, 274, 286].map((cx, i) => (
         <circle
           key={cx}
           cx={cx}
           cy={i % 2 === 0 ? 27 : 21}
           r="1.4"
-          fill="#E6D5B5"
-          fillOpacity="0.65"
+          fill={i % 2 === 0 ? '#EFE2CA' : '#F3D5C1'}
+          fillOpacity="0.82"
         />
       ))}
     </svg>
@@ -262,11 +261,12 @@ export function RoseDivider({ className = '', short = false }) {
       <svg width="16" height="16" viewBox="0 0 20 20" fill="none">
         <path
           d="M10 2L12.4 7.6L18 10L12.4 12.4L10 18L7.6 12.4L2 10L7.6 7.6L10 2Z"
-          fill="#4A0D1F"
+          fill="#DFA5B0"
+          fillOpacity="0.88"
           stroke="#C6A15B"
           strokeWidth="1"
         />
-        <circle cx="10" cy="10" r="2" fill="#E6D5B5" />
+        <circle cx="10" cy="10" r="2" fill="#F4EEE5" />
       </svg>
       <span className="h-px flex-1 bg-gradient-to-l from-transparent via-[#C6A15B]/70 to-[#C6A15B]/70" />
     </div>

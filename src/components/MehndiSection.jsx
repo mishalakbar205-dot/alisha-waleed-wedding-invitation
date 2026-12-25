@@ -16,7 +16,7 @@ const iconMap = {
  * warm antique gold & plum-tinted ornamental styling.
  */
 export function MehndiSection() {
-  const { celebration, events, venue } = weddingData;
+  const { celebration, events } = weddingData;
   const mehndi = events.mehndi;
 
   return (
@@ -50,25 +50,8 @@ export function MehndiSection() {
                 {mehndi.badge}
               </p>
 
-              {/* Reference-style Framed Venue Photograph */}
-              <div className="mx-auto my-5 w-full border border-[#C6A15B]/55 bg-[#12070B] p-[4px] shadow-[0_10px_28px_rgba(0,0,0,0.5)] sm:my-6">
-                <div className="relative overflow-hidden border border-[#C6A15B]/25">
-                  <img
-                    src={venue.photoUrl}
-                    alt={`${venue.name} — Lahore`}
-                    loading="eager"
-                    decoding="async"
-                    className="block h-auto w-full object-cover object-center transition-transform duration-700 ease-out hover:scale-[1.03]"
-                  />
-                  <div
-                    className="pointer-events-none absolute inset-0 shadow-[inset_0_0_20px_rgba(16,12,13,0.35)]"
-                    aria-hidden="true"
-                  />
-                </div>
-              </div>
-
               {/* Split Horizontal Date Bar (reference Screenshot 6 pattern) */}
-              <div className="mx-auto mt-5 flex w-full max-w-[290px] items-center justify-center gap-2 sm:gap-3">
+              <div className="mx-auto mt-6 flex w-full max-w-[290px] items-center justify-center gap-2 sm:mt-7 sm:gap-3">
                 <div className="flex-1 whitespace-nowrap border-y border-[#C6A15B]/45 py-1.5 font-serif text-[clamp(0.74rem,3.3vw,0.84rem)] text-[#E6D5B5]">
                   {mehndi.dayLabel}
                 </div>
