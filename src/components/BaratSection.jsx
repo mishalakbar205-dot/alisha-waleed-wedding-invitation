@@ -15,13 +15,26 @@ const iconMap = {
  * custom Mughal dome & Rukhsati doli illustration.
  */
 export function BaratSection() {
-  const { events, venue } = weddingData;
+  const { celebration, events, venue } = weddingData;
   const barat = events.barat;
 
   return (
-    <section className="band-maroon relative overflow-hidden px-4 pt-4 pb-14 text-center sm:px-5 sm:pb-16">
+    <section className="band-maroon relative overflow-hidden px-4 pt-12 pb-14 text-center sm:px-5 sm:pt-14 sm:pb-16">
+      <div className="mughal-pattern-subtle pointer-events-none absolute inset-0 opacity-35" />
+
       <div className="relative z-10 mx-auto max-w-[356px] md:max-w-[392px]">
+        {/* "The Celebration" Header (matches reference Screenshot 3 & 4) */}
         <Reveal>
+          <h2 className="font-serif text-[clamp(1.85rem,8vw,2.15rem)] font-medium tracking-wide text-[#F4EEE5]">
+            {celebration.heading}
+          </h2>
+          <div className="mx-auto my-3 h-px w-12 bg-[#C6A15B]" />
+          <p className="mx-auto max-w-[285px] text-balance font-serif text-[clamp(0.95rem,4vw,1.02rem)] leading-relaxed text-[#E6D5B5]/85">
+            {celebration.subtitle}
+          </p>
+        </Reveal>
+
+        <Reveal delay={0.14} className="mt-9 sm:mt-10">
           <div className="arch-top relative overflow-hidden border border-[#C6A15B]/70 bg-gradient-to-b from-[#420B1C] via-[#260711] to-[#12070B] px-4 pt-11 pb-7 shadow-[0_20px_55px_rgba(0,0,0,0.62)] sm:px-5 sm:pt-12 sm:pb-8">
             <div className="arch-top pointer-events-none absolute inset-[5px] border border-[#E6D5B5]/24" />
 

@@ -29,8 +29,8 @@ export const weddingData = {
     eyebrow: 'You Are Cordially Invited',
     subtitle: 'To Celebrate The Wedding Of',
     splitDate: {
-      left: 'Wed – Thu',
-      center: '20–21',
+      left: 'Thursday',
+      center: '21',
       right: 'January 2027',
     },
     ctaLabel: 'Open Your Invitation',
@@ -51,24 +51,10 @@ export const weddingData = {
 
   celebration: {
     heading: 'The Celebration',
-    subtitle: 'Two auspicious evenings, two families, and a lifetime of blessings.',
+    subtitle: 'One special day, two hearts, and a lifetime of blessings.',
   },
 
   events: {
-    mehndi: {
-      id: 'mehndi',
-      title: 'Rasm-e-Hina / Mehndi',
-      badge: 'Programme (In Sha Allah)',
-      dayLabel: 'Wednesday',
-      dayNumber: '20',
-      monthYear: 'January 2027',
-      fullDate: 'Wednesday, 20th January 2027',
-      schedule: [
-        { label: 'Reception of Guests', time: '6:30 PM', icon: 'users' },
-        { label: 'Mehndi', time: '8:00 PM', icon: 'sparkles' },
-        { label: 'Dinner', time: '9:00 PM', icon: 'utensils' },
-      ],
-    },
     barat: {
       id: 'barat',
       title: 'Barat',

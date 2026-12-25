@@ -6,7 +6,6 @@ import { FloralCorner } from './components/Ornaments';
 import { MusicController } from './components/MusicController';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import { InvitationSection } from './components/InvitationSection';
-import { MehndiSection } from './components/MehndiSection';
 import { BaratSection } from './components/BaratSection';
 import { VenueSection } from './components/VenueSection';
 import { CountdownTimer } from './components/CountdownTimer';
@@ -158,7 +157,6 @@ export default function App() {
                 <MusicController isPlaying={isPlaying} onToggle={handleToggleMusic} />
 
                 <InvitationSection />
-                <MehndiSection />
                 <BaratSection />
                 <VenueSection />
                 <CountdownTimer />
